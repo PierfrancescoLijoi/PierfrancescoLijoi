@@ -1,6 +1,6 @@
 # Hi, I'm Pierfrancesco 👋
 
-I'm an AI Engineer at Accenture and former AI Engineer at The LEGO Group.
+Former AI Engineer Analyst at Accenture and former AI Engineer at The LEGO Group.
 
 I work on production-grade AI systems, LLM/RAG pipelines, ML engineering, cloud-native backend services, and developer tooling.
 
