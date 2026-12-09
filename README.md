@@ -1,8 +1,8 @@
 # Hi, I'm Pierfrancesco 👋
 
-Former AI Engineer Analyst at Accenture and former AI Engineer at The LEGO Group.
+Former AI Engineer at Aeven and The LEGO Group, former AI Engineer Analyst at Accenture, and open-source contributor to [OpenJarvis (Stanford University)](https://github.com/open-jarvis/OpenJarvis).
 
-I work on production-grade AI systems, LLM/RAG pipelines, ML engineering, cloud-native backend services, and developer tooling.
+I work on production-grade AI systems, LLM/RAG pipelines, Agentic AI, MCP, ML engineering, MLOps/LLMOps, cloud-native and on-premises architectures, and AI-powered developer tooling.
 
 ## 🚀 What I work on
 
@@ -15,11 +15,21 @@ I work on production-grade AI systems, LLM/RAG pipelines, ML engineering, cloud-
 
 ## 🛠️ Tech Stack
 
-**Languages:** Java, Python, C, C#, Go, SQL  
-**ML/AI:** PyTorch, TensorFlow, Scikit-learn, Feature Engineering, LLM Integration, LangGraph, LangChain, NLP, Retrieval-Augmented Generation (RAG)  
-**Cloud/DevOps:** AWS, Azure Functions, Docker, Terraform, Kubernetes, CI/CD, GitHub Actions, Infrastructure as Code  
-**Backend/Data:** FastAPI, Spark, Pandas, PostgreSQL, MySQL, MongoDB  
-**Software Engineering:** Testing, code quality, observability, automation, distributed systems
+**Languages:** Python, SQL, Java, Go, C, C#, TypeScript
+
+**AI/ML & LLM:** PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers, LangChain, LangGraph, NLP, Prompt Engineering (Templates, Few-shot, Tool/Function Calling), Model Evaluation, Feature Engineering, Statistics & Experiment Design
+
+**RAG & Retrieval:** Retrieval-Augmented Generation (RAG), Hybrid Search (BM25/FTS + Dense Retrieval), Vector Databases (pgvector), Reciprocal Rank Fusion (RRF), Reranking, Embeddings, Hugging Face TEI, Grounding & Citations, ACL-aware Retrieval
+
+**Agentic AI & Integration:** AI Agents, Model Context Protocol (MCP), LLM Orchestration, Tool Integration
+
+**Backend & MLOps:** FastAPI, Microservices, Docker, Kubernetes, CI/CD (GitHub Actions), MLOps, LLMOps
+
+**Cloud & Data:** AWS, Azure, Terraform, Infrastructure as Code (IaC), PostgreSQL, MySQL, MongoDB, Pandas, NumPy, Apache Spark, Data Pipelines
+
+**Software Engineering:** React, Distributed Systems, Automated Testing, Code Quality, Observability, Automation, System Design
+
+**AI Security & Governance:** Access Control (ACL/RBAC), GDPR Compliance, Audit Logging, Least Privilege, Secure AI Integration
 
 ## 🌍 International Background
 
