@@ -1,6 +1,6 @@
 # Hi, I'm Pierfrancesco 👋
 
-Former AI Engineer at The LEGO Group, former AI Engineer at Accenture, and open-source contributor to [OpenJarvis (Stanford University)](https://github.com/open-jarvis/OpenJarvis).
+Former AI Engineer at The LEGO Group and Accenture, and open-source contributor to [OpenJarvis (Stanford University)](https://github.com/open-jarvis/OpenJarvis) and [RAG-Anything (HKUDS)](https://github.com/HKUDS/RAG-Anything).
 
 I work on production-grade AI systems, LLM/RAG pipelines, Agentic AI, MCP, ML engineering, MLOps/LLMOps, cloud-native and on-premises architectures, and AI-powered developer tooling.
 
